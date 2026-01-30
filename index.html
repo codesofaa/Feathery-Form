@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+  </head>
+
+  <body>
+    <h1>Customer Survey</h1>
+
+    <!-- Form will render here -->
+    <div id="feathery-form"></div>
+    <script src="https://cdn.jsdelivr.net/npm/@feathery/react@latest/umd/index.js"></script>
+    <div id='container'></div>
+    <script>
+    (() => {
+        Feathery.init('68896ba6-767f-4a1c-a9d3-7a3455f6fb86')
+        const loginEnabled = false;
+        Feathery.renderAt('container', { formId: "3mzQcR" }, loginEnabled);
+    })();
+    </script>
+  </body>
+</html>
